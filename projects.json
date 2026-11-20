@@ -1,0 +1,274 @@
+{
+  "_help": "One entry per project, in the order they appear on the homepage. After editing, run: python3 build.py",
+  "projects": [
+    {
+      "slug": "please-dont-stand-up",
+      "title": "Please Don't Stand Up...",
+      "intro": "A documentary about the creative process behind Novo Amor's album 'Cannot Be, Whatsoever'",
+      "role": "Designer, Animator, Camera Operator",
+      "thumb": "please-dont-stand-up.jpg",
+      "hover_vimeo": "910410919",
+      "video": {"type": "youtube", "id": "8CKDeWCgvpg", "start": 70, "ratio": 56.206},
+      "credits": [
+        "Client: **Novo Amor**",
+        "Prod Co.: **Storm + Shelter**",
+        "Director: **Josh Bennett**",
+        "Executive Producer: **Gruff Vaughan, Ali Lacey**",
+        "Producer: **Amy Walpole, Nick Patterson**",
+        "Cinematographer: **Josh Bennett**",
+        "Additional Cinematography: **Lewis Jelley**",
+        "Edit: **Josh Bennett**",
+        "Colour: **Lewis Jelley**",
+        "Production Coordinator: **Natalie Roberts**",
+        "Designer, Animation: **Alex Bull**",
+        "Gaffer: **Matt Dunford**",
+        "Audio Mixer/Spark: **Isaac Powell**",
+        "Spark: **Alistair Brick**"
+      ]
+    },
+    {
+      "slug": "singletrack-solace",
+      "title": "Singletrack Solace",
+      "intro": "A mini-doc exploring an avid mountain bikers’ personal coping method for his mental health",
+      "role": "Director, DOP, Camera, Editor, Colour",
+      "thumb": "singletrack-solace.jpg",
+      "hover_vimeo": "910410987",
+      "video": {"type": "youtube", "id": "BwipwabCItQ", "ratio": 56.206},
+      "credits": [
+        "Talent: **Matthew Hale**",
+        "Producer: **Alex Bull**",
+        "Director: **Alex Bull, Tom Parsons**",
+        "Camera: **Alex Bull, Tom Parsons, Liam Rees**",
+        "Sound: **Chris Peet**",
+        "Production Assistant: **Michael Kenny**"
+      ]
+    },
+    {
+      "slug": "street-fighter-collection",
+      "title": "The Street Fighter Collection",
+      "intro": "A nostalgic launch video for Dyenamik's new Street Fighter Collection",
+      "role": "Director",
+      "thumb": "street-fighter-collection.jpg",
+      "hover_vimeo": "1027040079",
+      "video": {"type": "vimeo", "id": "1027033063", "ratio": 56.25},
+      "credits": [
+        "Client: [@dyenamik_official](https://www.instagram.com/dyenamik_official/) [@streetfightergame](https://www.instagram.com/streetfightergame/)",
+        "Producer: [@maashwell](https://www.instagram.com/maashwell/)",
+        "Director: ✌🏻",
+        "DOP: [@lewisjelleydop](https://www.instagram.com/lewisjelleydop/)",
+        "AD: [@piggventures](https://www.instagram.com/piggventures/)",
+        "1st AC: [@sava.stefanov](https://www.instagram.com/sava.stefanov/)",
+        "Gaffer: [@dave_thegaffer](https://www.instagram.com/dave_thegaffer/)",
+        "Spark: [@themichaelsides](https://www.instagram.com/themichaelsides/)",
+        "Art Dir: [@phoebeferndesigns](https://www.instagram.com/phoebeferndesigns/)",
+        "Costume: [@k8_not_h8](https://www.instagram.com/k8_not_h8/)",
+        "Edit: ✌🏻",
+        "VFX: [@nuffmotion](https://www.instagram.com/nuffmotion/)",
+        "Sound Mix: Cranc",
+        "Soundtrack: [@northhousestudio](https://www.instagram.com/northhousestudio/)",
+        "Grade: [@lewisjelleydop](https://www.instagram.com/lewisjelleydop/)",
+        "Kit: [@pacerentals](https://www.instagram.com/pacerentals/) [@cameraonerental](https://www.instagram.com/cameraonerental/) [@virentaluk](https://www.instagram.com/virentaluk/)",
+        "Additional Support: [@stormandshelter](https://www.instagram.com/stormandshelter/) [@liquid.analog](https://www.instagram.com/liquid.analog/)"
+      ]
+    },
+    {
+      "slug": "dr-martens",
+      "title": "Dr. Martens FY22",
+      "intro": "A punchy animation showing off Dr. Marten's key highlights for financial year 2022",
+      "role": "Director, Editor, Designer, Animator",
+      "thumb": "dr-martens.jpg",
+      "hover_vimeo": "910410853",
+      "video": {"type": "vimeo", "id": "921766566", "ratio": 56.25},
+      "credits": [
+        "Client: **Dr. Martens**",
+        "Agency: **Three Thirty Studio**",
+        "Director, Editor, Designer, Animator: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "i-walk-on",
+      "title": "I Walk On",
+      "intro": "A promotional video introducing the new Yogi Bare X Liverpool FC official performance Yoga Mat",
+      "role": "Camera, Gaffer, Photographer",
+      "thumb": "i-walk-on.jpg",
+      "hover_vimeo": "910411088",
+      "video": {"type": "youtube", "id": "brega8039Zg", "ratio": 56.206},
+      "credits": [
+        "Client: **Yogi Bare**",
+        "Prod Co.: **Trust Productions**",
+        "Director: **Hamish Kay**",
+        "Camera, Gaffer, Photographer: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "where-ambition-takes-flight",
+      "title": "Where Ambition Takes Flight",
+      "intro": "An isometric-style animation introducing the Development Bank of Wales' new brand identity",
+      "role": "Director, Designer, Animator",
+      "thumb": "where-ambition-takes-flight.jpg",
+      "hover_vimeo": "910410780",
+      "video": {"type": "youtube", "id": "Njt8KUL9yRg", "ratio": 56.206},
+      "credits": [
+        "Client: **Development Bank of Wales**",
+        "Agency: **Marsden/Mee**",
+        "Director, Designer, Animator: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "braintrain",
+      "title": "Braintrain",
+      "intro": "A fun animated explainer surrounding one of Cardiff University's main research projects",
+      "role": "Director, Designer, Animator",
+      "thumb": "braintrain.jpg",
+      "hover_vimeo": "910410815",
+      "video": {"type": "vimeo", "id": "921771339", "ratio": 56.25},
+      "credits": [
+        "Client: **Cardiff University**",
+        "Prod Co.: **Storm + Shelter**",
+        "Director, Designer, Animator: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "website-launch",
+      "title": "Website Launch",
+      "intro": "A series of 5 bilingual explainer animations for launch of Welsh Water's new website",
+      "role": "Director, Designer, Animator",
+      "thumb": "website-launch.jpg",
+      "hover_vimeo": "910411054",
+      "video": {"type": "vimeo", "id": "921774279", "ratio": 56.25},
+      "credits": [
+        "Client: **Welsh Water**",
+        "Agency: **Kagool**",
+        "Prod Co.: **Storm + Shelter**",
+        "Director: **Alex Bull**",
+        "Animation, Designer: **Sean Cox**"
+      ]
+    },
+    {
+      "slug": "time-to-learn",
+      "title": "Time to Learn",
+      "intro": "A series of short social animations to drive users to the language learning app: Busuu",
+      "role": "Director, Designer, Animator",
+      "thumb": "time-to-learn.jpg",
+      "hover_vimeo": "910410802",
+      "video": {"type": "vimeo", "id": "921777078", "ratio": 100},
+      "credits": [
+        "Client: **Busuu**",
+        "Director, Designer, Animator: **Alex Bull**",
+        "Additional Animation: **Darryl Hunt**"
+      ]
+    },
+    {
+      "slug": "one-region-one-network",
+      "title": "One Region, One Network",
+      "intro": "A bilingual explainer animation about the SE Wales Transport Commission’s recent findings",
+      "role": "Director, Designer, Animator",
+      "thumb": "one-region-one-network.jpg",
+      "hover_vimeo": "910411033",
+      "video": {"type": "youtube", "id": "CxXMEl5dx0k", "ratio": 56.206},
+      "credits": [
+        "Client: **Welsh Gov**",
+        "Prod Co.: **Storm + Shelter**",
+        "Director, Designer, Animator: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "introducing-our-technology",
+      "title": "Introducing Our Technology",
+      "intro": "A mixed-media style animation Introducing the innovative technology from Advetec",
+      "role": "Director, Designer, Animator",
+      "thumb": "introducing-our-technology.jpg",
+      "hover_vimeo": "910410755",
+      "video": {"type": "vimeo", "id": "921778159", "ratio": 56.25},
+      "credits": [
+        "Client: **Advetec**",
+        "Agency: **Three Thirty Studio**",
+        "Producer: **Paul Alexander**",
+        "Director, Designer, Animator: **Alex Bull**",
+        "Sound Design: **Tom Kavanagh**",
+        "VO Artist: **Kate Novak**"
+      ]
+    },
+    {
+      "slug": "vantablack",
+      "title": "Vantablack",
+      "intro": "A live performance music video of Novo Amor's new single Vantablack",
+      "role": "Camera, Grip",
+      "thumb": "vantablack.jpg",
+      "hover_vimeo": "910411006",
+      "video": {"type": "youtube", "id": "d_QCqAD7pn4", "ratio": 56.206},
+      "credits": [
+        "Client: **Novo Amor**",
+        "Prod Co.: **Storm + Shelter**",
+        "Executive Producer: **Nick Patterson, Gruff Vaughan**",
+        "Producer: **Jess Gardner**",
+        "Director: **Josh Bennett**",
+        "Cinematographer: **Lewis Jelley**",
+        "Camera Operator, Grip: **Alex Bull**",
+        "Edit: **Josh Bennett**",
+        "Colour: **Lewis Jelley**",
+        "Production Coordinator: **Charlotte Harris**",
+        "Production Assistants: **Alex Banks, Joey Davis, Kai Axmacher**"
+      ]
+    },
+    {
+      "slug": "stress-free-party-season",
+      "title": "Stress-free Party Season",
+      "intro": "An advert for the new calming range for Pet Drugs Online UK",
+      "role": "Gaffer, Camera, Grip",
+      "thumb": "stress-free-party-season.jpg",
+      "hover_vimeo": "910410966",
+      "video": {"type": "youtube", "id": "_NyI4mpbsG4", "ratio": 56.206},
+      "credits": [
+        "Client: **Pet Drugs Online**",
+        "Prod Co.: **Trust Productions**",
+        "Director: **Hamish Kay**",
+        "Gaffer, Camera, Grip: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "circuit-tracks",
+      "title": "Circuit Tracks",
+      "intro": "A launch animation for Novations highly anticipated new product release: Circuit Tracks",
+      "role": "Director, Designer, Animator",
+      "thumb": "circuit-tracks.jpg",
+      "hover_vimeo": "910410834",
+      "video": null,
+      "credits": [
+        "Client: **Novation**",
+        "Prod Co.: **Storm + Shelter**",
+        "Director, Designer, Animator: **Alex Bull**"
+      ]
+    },
+    {
+      "slug": "iceland",
+      "title": "Iceland",
+      "intro": "A personal travel project capturing Iceland over a 5-day trip",
+      "role": "Director, Camera, Edit, Colour",
+      "thumb": "iceland.jpg",
+      "hover_vimeo": "910410870",
+      "video": {"type": "youtube", "id": "ZOVFVGZaQSE", "start": 44, "ratio": 56.206},
+      "credits": [
+        "Director and Editor: **Alex Bull**",
+        "",
+        "**Locations Featured:** Gerðuberg basalt columns, Kirkjufell, Kerlingarfoss, Djúpalónssandur, Skogafoss, Dyrhólaey, Reynisfjara and Fjaðrárgljúfur Canyon.",
+        "**Equipment used:** RED Komodo, Canon 15-35mm 2.8 RF, DJI Mavic 3 Pro, PolarPro VND"
+      ]
+    },
+    {
+      "slug": "were-just-getting-started",
+      "title": "We're Just Getting Started",
+      "intro": "An energetic animation highlighting the key achievements of Level 20 over the years",
+      "role": "Director, Designer, Animator",
+      "thumb": "were-just-getting-started.jpg",
+      "hover_vimeo": "910410898",
+      "video": {"type": "vimeo", "id": "921202360", "ratio": 56.25},
+      "credits": [
+        "Client: **Level 20**",
+        "Agency: **Three Thirty Studio**",
+        "Producer: **Paul Alexander**",
+        "Director, Designer, Animator: **Alex Bull**"
+      ]
+    }
+  ]
+}
