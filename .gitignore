@@ -2,3 +2,4 @@ deploy-token.txt
 .DS_Store
 __pycache__/
 Preview site.command
+.deploy.bundle
