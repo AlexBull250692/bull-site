@@ -3,3 +3,4 @@ deploy-token.txt
 __pycache__/
 Preview site.command
 .deploy.bundle
+Publish site.command
