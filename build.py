@@ -30,6 +30,19 @@ ICON_MENU_ARROW = '<svg width="100%" viewBox="0 0 23 23" fill="currentColor" xml
 ICON_BACK_ARROW = '<svg width="100%" viewBox="0 0 29 23" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0.939402 10.4393C0.353615 11.0251 0.353615 11.9749 0.939402 12.5607L10.4853 22.1066C11.0711 22.6924 12.0209 22.6924 12.6067 22.1066C13.1924 21.5208 13.1924 20.5711 12.6067 19.9853L4.12138 11.5L12.6067 3.01472C13.1925 2.42893 13.1925 1.47918 12.6067 0.893397C12.0209 0.30761 11.0711 0.30761 10.4853 0.893397L0.939402 10.4393ZM28.8701 10L2.00006 10L2.00006 13L28.8701 13L28.8701 10Z"/></svg>'
 
 
+PERSON = json.dumps({
+    "@context": "https://schema.org", "@type": "Person", "name": "Alex Bull",
+    "jobTitle": "Filmmaker and Motion Designer", "url": SITE["url"] + "/",
+    "email": "mailto:" + SITE["email"], "sameAs": list(SITE["socials"].values()),
+    "address": {"@type": "PostalAddress", "addressRegion": "South Wales", "addressCountry": "GB"},
+}, ensure_ascii=False)
+# Homepage only: connect to Vimeo early (the showreel starts sooner) + who-this-is data for search engines
+HOME_EXTRA = ('<link rel="preconnect" href="https://player.vimeo.com">\n'
+              '<link rel="preconnect" href="https://i.vimeocdn.com" crossorigin>\n'
+              '<link rel="preconnect" href="https://f.vimeocdn.com" crossorigin>\n'
+              f'<script type="application/ld+json">{PERSON}</script>\n')
+
+
 def rich(line):
     """Tiny markup for credit lines: **bold** and [text](url)."""
     out = e(line, quote=False)
@@ -39,9 +52,9 @@ def rich(line):
     return out
 
 
-def head(title, description, base, canonical):
+def head(title, description, base, canonical, image="assets/og-image.jpg", extra=""):
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <title>{e(title)}</title>
@@ -52,7 +65,10 @@ def head(title, description, base, canonical):
 <meta property="og:description" content="{e(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{e(canonical)}">
-<link rel="preload" href="{base}assets/fonts/ApfelGrotezk-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:site_name" content="Alex Bull">
+<meta property="og:image" content="{e(SITE['url'])}/{e(image)}">
+<meta name="twitter:card" content="summary_large_image">
+{extra}<link rel="preload" href="{base}assets/fonts/ApfelGrotezk-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{base}assets/css/site.css">
 <link rel="icon" type="image/png" href="{base}assets/img/favicon.png">
 <link rel="apple-touch-icon" href="{base}assets/img/apple-touch-icon.png">
@@ -70,7 +86,7 @@ def nav_and_menu(base, home_href, is_home):
   <div class="nav-socials">
     <a aria-label="Link to Instagram" rel="noopener noreferrer" href="{e(s['instagram'])}" target="_blank" class="social-link w-inline-block"><div class="social-img w-embed">{ICON_INSTAGRAM}</div></a>
     <a aria-label="Link to LinkedIn" rel="noopener noreferrer" href="{e(s['linkedin'])}" target="_blank" class="social-link is-linked w-inline-block"><div class="social-img w-embed">{ICON_LINKEDIN}</div></a>
-    <a aria-label="Link to Youtube" rel="noopener noreferrer" href="{e(s['youtube'])}" target="_blank" class="social-link is-yt w-inline-block"><div class="social-img w-embed">{ICON_YOUTUBE}</div></a>
+    <a aria-label="Link to YouTube" rel="noopener noreferrer" href="{e(s['youtube'])}" target="_blank" class="social-link is-yt w-inline-block"><div class="social-img w-embed">{ICON_YOUTUBE}</div></a>
   </div>
   <button type="button" class="nav-button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><div class="menu-open w-embed">{ICON_PLUS}</div></button>
 </div>
@@ -83,7 +99,7 @@ def nav_and_menu(base, home_href, is_home):
       <a href="mailto:{e(SITE['email'])}" class="text-cta">Say hello ✉️</a>
     </div>
     <div class="menu-column-2">
-      <div><div>{e(SITE['email'])}<br>{e(SITE['phone_display'])}</div></div>
+      <div><div><a href="mailto:{e(SITE['email'])}" class="decoration-none">{e(SITE['email'])}</a><br><a href="tel:{e(SITE['phone_link'])}" class="decoration-none">{e(SITE['phone_display'])}</a></div></div>
       <div class="menu-arrow w-embed">{ICON_MENU_ARROW}</div>
       <div><span class="text-color-grey">Notable clients:</span> {e(SITE['notable_clients'], quote=False)}<br><br><span class="text-color-grey">Notable Studios: </span>{e(SITE['notable_studios'], quote=False)}</div>
     </div>
@@ -106,7 +122,7 @@ def footer(base):
     <div class="footer-socials">
       <a href="{e(s['instagram'])}" target="_blank" rel="noopener noreferrer" class="footer-link w-inline-block"><div>Instagram</div></a>
       <a href="{e(s['linkedin'])}" target="_blank" rel="noopener noreferrer" class="footer-link w-inline-block"><div>LinkedIn</div></a>
-      <a href="{e(s['youtube'])}" target="_blank" rel="noopener noreferrer" class="footer-link w-inline-block"><div>Youtube</div></a>
+      <a href="{e(s['youtube'])}" target="_blank" rel="noopener noreferrer" class="footer-link w-inline-block"><div>YouTube</div></a>
     </div>
     <div class="footer-copyright">{e(SITE['copyright'], quote=False)}</div>
   </div>
@@ -132,9 +148,10 @@ def home():
     reel = SITE["showreel_vimeo"]
     cards = "".join(card(p) for p in PROJECTS)
     return (
-        head(SITE["title"], SITE["description"], "", SITE["url"] + "/")
+        head(SITE["title"], SITE["description"], "", SITE["url"] + "/", extra=HOME_EXTRA)
         + nav_and_menu("", "./", True)
-        + f"""<section id="hero" class="hero-section">
+        + f"""<h1 class="visually-hidden">Alex Bull — Filmmaker and Motion Designer, South Wales</h1>
+<section id="hero" class="hero-section">
   <div class="video-overlay"></div>
   <div class="hero-video"><div class="video-embed w-embed"><iframe src="https://player.vimeo.com/video/{reel}?background=1" title="Showreel Video" allow="autoplay; fullscreen" tabindex="-1"></iframe></div></div>
 </section>
@@ -179,7 +196,8 @@ def project(p):
     base = "../../"
     credits = "".join(f"<p>{rich(line) if line else '&zwj;'}</p>" for line in p.get("credits", []))
     return (
-        head(f"{p['title']} — Alex Bull", p["intro"], base, f"{SITE['url']}/project/{p['slug']}")
+        head(f"{p['title']} — Alex Bull", p["intro"], base, f"{SITE['url']}/project/{p['slug']}/",
+             image=f"assets/img/projects/{p['thumb']}")
         + nav_and_menu(base, base, False)
         + f"""<section class="section">
   <div class="padding-section-large">
@@ -234,10 +252,14 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(project(p), encoding="utf-8")
 
-    urls = [SITE["url"] + "/"] + [f"{SITE['url']}/project/{s}" for s in slugs]
+    urls = [SITE["url"] + "/"] + [f"{SITE['url']}/project/{s}/" for s in slugs]
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+
+    (ROOT / "robots.txt").write_text(
+        ("User-agent: *\nDisallow: /\n" if SITE.get("noindex")
+         else f"User-agent: *\nAllow: /\n\nSitemap: {SITE['url']}/sitemap.xml\n"), encoding="utf-8")
 
     missing = [p["thumb"] for p in PROJECTS if not (ROOT / "assets/img/projects" / p["thumb"]).exists()]
     print(f"Built homepage + {len(PROJECTS)} project pages.")

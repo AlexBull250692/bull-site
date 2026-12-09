@@ -1,13 +1,13 @@
 {
   "_help": "Site-wide text and links. After editing, run: python3 build.py",
   "noindex": false,
-  "title": "Alex Bull Portfolio",
+  "title": "Alex Bull | Filmmaker & Motion Designer, South Wales",
   "description": "Alex Bull is an award-winning Filmmaker and Motion Designer based in Wales.",
   "url": "https://www.bull.film",
   "email": "iamalexbull@gmail.com",
   "phone_display": "+44 (0) 7969 881 835",
   "phone_link": "+447969881835",
-  "copyright": "© 2024 ALEX BULL",
+  "copyright": "© 2026 ALEX BULL",
   "showreel_vimeo": "892594403",
   "socials": {
     "instagram": "https://www.instagram.com/bandwagonbull/",
@@ -20,6 +20,6 @@
     "I have over a decade of experience working for leading creative studios and agencies creating cool sh*t for global clients, big and small. With a background heavily-rooted in design, I specialise in short-form branded content that gets noticed and makes an impact.",
     "I also like to work with nice, ambitious people who enjoy the process, ‘coz that’s why I got into this stuff in the first place."
   ],
-  "notable_clients": "Twitter, O2, GSK, AutoTrader, Yamaha, Openreach, Diageo, British Land, Focusrite, Novation, Cardiff University, Arts Council of Wales, BAE Systems, Dr. Martens, Pets At Home, Johnson Matthey, The Royal Mint, Welsh Gov, Welsh Water, Public Health Wales, Welsh Blood Service, Busuu, That Peter Crouch Podcast, Cambridge University, Syncona, Level20",
+  "notable_clients": "Twitter, O2, GSK, AutoTrader, Yamaha, Openreach, Diageo, British Land, Focusrite, Novation, Cardiff University, Arts Council of Wales, BAE Systems, Dr. Martens, Pets At Home, Johnson Matthey, The Royal Mint, Welsh Gov, Welsh Water, Public Health Wales, Welsh Blood Service, Busuu, That Peter Crouch Podcast, Cambridge University, Syncona, Level 20",
   "notable_studios": "Addison Group (Now SuperUnion), SampsonMay, Comprend, Storm & Shelter, Three Thirty Studio, Flying Object, Blue Stag, Uned Studio, Orchard, Arobase Creative, Trust Productions, JBP Associates, Graphical, Marsden/Mee"
 }
