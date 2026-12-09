@@ -233,7 +233,7 @@
       "role": "Director, Designer, Animator",
       "thumb": "circuit-tracks.jpg",
       "hover_vimeo": "910410834",
-      "video": null,
+      "video": {"type": "vimeo", "id": "514352000", "ratio": 56.25},
       "credits": [
         "Client: **Novation**",
         "Prod Co.: **Storm + Shelter**",
