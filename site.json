@@ -1,6 +1,6 @@
 {
   "_help": "Site-wide text and links. After editing, run: python3 build.py",
-  "noindex": true,
+  "noindex": false,
   "title": "Alex Bull Portfolio",
   "description": "Alex Bull is an award-winning Filmmaker and Motion Designer based in Wales.",
   "url": "https://www.bull.film",
