@@ -69,7 +69,7 @@ def head(title, description, base, canonical, image="assets/og-image.jpg", extra
 <meta property="og:image" content="{e(SITE['url'])}/{e(image)}">
 <meta name="twitter:card" content="summary_large_image">
 {extra}<link rel="preload" href="{base}assets/fonts/ApfelGrotezk-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{base}assets/css/site.css">
+<link rel="stylesheet" href="{base}assets/css/site.css?v=3">
 <link rel="icon" type="image/png" href="{base}assets/img/favicon.png">
 <link rel="apple-touch-icon" href="{base}assets/img/apple-touch-icon.png">
 </head>
@@ -127,7 +127,7 @@ def footer(base):
     <div class="footer-copyright">{e(SITE['copyright'], quote=False)}</div>
   </div>
 </div>
-<script src="{base}assets/js/site.js" defer></script>
+<script src="{base}assets/js/site.js?v=3" defer></script>
 </body>
 </html>
 """
@@ -176,6 +176,15 @@ def home():
     )
 
 
+def video_hints(video):
+    """Connect to the video host straight away so the project film starts loading sooner."""
+    if not video:
+        return ""
+    hosts = (["https://www.youtube.com", "https://i.ytimg.com"] if video["type"] == "youtube"
+             else ["https://player.vimeo.com", "https://i.vimeocdn.com", "https://f.vimeocdn.com"])
+    return "".join(f'<link rel="preconnect" href="{h}">\n' for h in hosts)
+
+
 def embed(video):
     if not video:
         return ""
@@ -188,7 +197,7 @@ def embed(video):
         src = f"https://player.vimeo.com/video/{video['id']}"
         label = "Vimeo embed"
     return (f'<div style="padding-top:{video.get("ratio", 56.25)}%" class="w-video w-embed">'
-            f'<iframe src="{src}" title="{label}" loading="lazy" '
+            f'<iframe src="{src}" title="{label}" '
             f'allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>')
 
 
@@ -197,7 +206,7 @@ def project(p):
     credits = "".join(f"<p>{rich(line) if line else '&zwj;'}</p>" for line in p.get("credits", []))
     return (
         head(f"{p['title']} — Alex Bull", p["intro"], base, f"{SITE['url']}/project/{p['slug']}/",
-             image=f"assets/img/projects/{p['thumb']}")
+             image=f"assets/img/projects/{p['thumb']}", extra=video_hints(p.get('video')))
         + nav_and_menu(base, base, False)
         + f"""<section class="section">
   <div class="padding-section-large">

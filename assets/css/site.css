@@ -245,9 +245,10 @@ figcaption{text-align:center;margin-top:.25rem}
 .image-cover{transition:opacity .3s ease}
 .project-title{transition:opacity .3s ease,transform .3s ease}
 @media screen and (min-width:992px){
-  .project-card.is-hover .video-container{display:block}
-  .project-card.is-hover .image-cover{opacity:0}
-  .project-card.is-hover .project-title{opacity:0;transform:translateY(100%)}
+  /* the preview sits ready behind the thumbnail; the thumbnail fades only once it is playing */
+  .project-card.has-preview .video-container{display:block}
+  .project-card.is-playing .image-cover{opacity:0}
+  .project-card.is-playing .project-title{opacity:0;transform:translateY(100%)}
 }
 .video-container iframe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero-video iframe{width:100%;height:100%}
@@ -271,7 +272,7 @@ figcaption{text-align:center;margin-top:.25rem}
 
 /* Project titles stay readable on pale thumbnails */
 .project-card::after{content:"";z-index:2;pointer-events:none;background:linear-gradient(#0000,#0000008c);height:45%;position:absolute;inset:auto 0 0;transition:opacity .3s ease}
-@media screen and (min-width:992px){.project-card.is-hover::after{opacity:0}}
+@media screen and (min-width:992px){.project-card.is-playing::after{opacity:0}}
 
 /* Menu on short desktop/laptop screens: tighten it so nothing collides with the nav or the copyright */
 .menu-content{overflow-x:hidden;overflow-y:auto}
